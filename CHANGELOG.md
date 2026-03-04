@@ -1,5 +1,46 @@
 # Changelog
 
+## [2.7.0](https://github.com/langwatch/langwatch/compare/langwatch@v2.6.0...langwatch@v2.7.0) (2026-03-04)
+
+
+### Features
+
+* add grid/list view toggle and full-width borderless tables to suites ([#1899](https://github.com/langwatch/langwatch/issues/1899)) ([3a1293e](https://github.com/langwatch/langwatch/commit/3a1293e729f53d9c10217bb34adb2436cfd42681))
+* add tracing to HTTP agent test executions ([#1898](https://github.com/langwatch/langwatch/issues/1898)) ([41693dd](https://github.com/langwatch/langwatch/commit/41693ddf32192ecb2a096aacbea6897534e28c1d))
+* **app-layer:** organization plan provider ([#1867](https://github.com/langwatch/langwatch/issues/1867)) ([0cef465](https://github.com/langwatch/langwatch/commit/0cef4655be9928e203bcee9d7af15d2f66f43c30))
+* **app-layer:** organization plan provider + import fixed ([#1887](https://github.com/langwatch/langwatch/issues/1887)) ([61e2910](https://github.com/langwatch/langwatch/commit/61e291036ffc1f7bdbd9047174a2574f40ac2a99))
+* auto-copy .env files into new git worktrees ([#1901](https://github.com/langwatch/langwatch/issues/1901)) ([5bcb315](https://github.com/langwatch/langwatch/commit/5bcb315af564c3ccc4b1b3d45c218e21fcba8146))
+* automate low-risk PR evaluation with GitHub Actions workflow ([#1852](https://github.com/langwatch/langwatch/issues/1852)) ([da6b3a8](https://github.com/langwatch/langwatch/commit/da6b3a8e4f8f0dea2b53e04ee493c2d4a14e596f))
+* event group queue processor speed improvements ([#1888](https://github.com/langwatch/langwatch/issues/1888)) ([999c3ed](https://github.com/langwatch/langwatch/commit/999c3ed258e6d111a75aaa134e3cb987599e91f3))
+* **event-sourcing:** add support for reactors on map projections ([#1868](https://github.com/langwatch/langwatch/issues/1868)) ([f7e1be4](https://github.com/langwatch/langwatch/commit/f7e1be40b72a0c247b993c86fdebfc344b2a8659))
+* group evaluation re-runs in trace details tab ([#1902](https://github.com/langwatch/langwatch/issues/1902)) ([064c44b](https://github.com/langwatch/langwatch/commit/064c44b4e6380198049c7b98a64149be386afa4f))
+* replace traces/threads switch with segmented control ([#1882](https://github.com/langwatch/langwatch/issues/1882)) ([fe8b66c](https://github.com/langwatch/langwatch/commit/fe8b66c7833e7b5cbe5bc77dbddd24fd3c2f3de9))
+* scenario run detail drawer for inline result viewing ([#1925](https://github.com/langwatch/langwatch/issues/1925)) ([c4de976](https://github.com/langwatch/langwatch/commit/c4de9762b2f3ef2f389fcc1bd93b2080f73f7f94))
+* **skynet:** bunch of improvements to stats, reliability, ux, performance ([#1871](https://github.com/langwatch/langwatch/issues/1871)) ([b5b4d5b](https://github.com/langwatch/langwatch/commit/b5b4d5b5abd29fa169257c4ed5b12bd4ef6efd5c))
+* **suites:** exclude archived scenarios and targets from suite runs ([#1828](https://github.com/langwatch/langwatch/issues/1828)) ([7cab044](https://github.com/langwatch/langwatch/commit/7cab044c820a5ff21501181e2aa4abf0245afb3e))
+* updated mastra example in typescript sdk to use 1.0 api ([#1872](https://github.com/langwatch/langwatch/issues/1872)) ([f738633](https://github.com/langwatch/langwatch/commit/f738633951c6f2d0db3372f9be913e9f0c7d5d51))
+
+
+### Bug Fixes
+
+* add missing safety evaluators to type selector drawer ([#1929](https://github.com/langwatch/langwatch/issues/1929)) ([d15a861](https://github.com/langwatch/langwatch/commit/d15a861e61e0a62ea51adfd46cc11ef8f0fbeefc))
+* agent type selector drawer closes immediately in scenario editor ([#1908](https://github.com/langwatch/langwatch/issues/1908)) ([4453bd7](https://github.com/langwatch/langwatch/commit/4453bd7a2bd59611843cc823c56debe1da43e804))
+* **app-layer:** revert app-layer plan provider and circular dependency fix ([#1885](https://github.com/langwatch/langwatch/issues/1885)) ([ee48fde](https://github.com/langwatch/langwatch/commit/ee48fde2ae325410fd5605bd5b515fb9e17235bf))
+* import getApp directly to avoid circular dependency ([#1883](https://github.com/langwatch/langwatch/issues/1883)) ([df687c9](https://github.com/langwatch/langwatch/commit/df687c9266c375d72be4901c9a2b50941a298bf4))
+* register evaluations fallback worker on startup ([#1886](https://github.com/langwatch/langwatch/issues/1886)) ([20c6e10](https://github.com/langwatch/langwatch/commit/20c6e10f39221af34650debff043d6f813c6de7e))
+* restore bullboard project removed in [#1865](https://github.com/langwatch/langwatch/issues/1865) ([#1916](https://github.com/langwatch/langwatch/issues/1916)) ([94329d4](https://github.com/langwatch/langwatch/commit/94329d41c2fc68752596d83df667448d09fb0dca))
+* show agent type selector when creating agent from scenario editor ([#1897](https://github.com/langwatch/langwatch/issues/1897)) ([c4a9c8d](https://github.com/langwatch/langwatch/commit/c4a9c8d7f9cae7a487d41b379689f9dfbcb1d7d8)), closes [#1566](https://github.com/langwatch/langwatch/issues/1566)
+* **suites:** replace double loading spinner with skeleton placeholders ([#1907](https://github.com/langwatch/langwatch/issues/1907)) ([80eb1b4](https://github.com/langwatch/langwatch/commit/80eb1b429c2bc55e3009bff0b235e64fe02da004))
+* **trace-processing:** update TTL and add delay for evaluationTrigger reactor ([#1881](https://github.com/langwatch/langwatch/issues/1881)) ([1d7aaaa](https://github.com/langwatch/langwatch/commit/1d7aaaa0502fec8225d2f2602f4c201af17c50cd))
+
+
+### Miscellaneous
+
+* **deps:** bump safe npm dependencies (19 dependabot PRs) ([#1931](https://github.com/langwatch/langwatch/issues/1931)) ([4d7607e](https://github.com/langwatch/langwatch/commit/4d7607e5d467749e2e47fc3b0b2b58c212bc8721))
+* event sourcing pausing + simulation run state datetime bug ([#1893](https://github.com/langwatch/langwatch/issues/1893)) ([c6fb77f](https://github.com/langwatch/langwatch/commit/c6fb77f6510d9518307016fd686b30bf022ad5c0))
+* simplify billing projection handling, improve skynet, improve groupqueue concurrecy ([#1892](https://github.com/langwatch/langwatch/issues/1892)) ([0273a42](https://github.com/langwatch/langwatch/commit/0273a4250799693bd5f37aa7a949dd339f9d4e25))
+* **trace-processing:** cleanup and improve span normalisation and canonicalisation, and trace summarisation ([#1869](https://github.com/langwatch/langwatch/issues/1869)) ([e7b7715](https://github.com/langwatch/langwatch/commit/e7b7715af04bb7a45ce9a78202bd8f1f2344042b))
+
 ## [2.6.0](https://github.com/langwatch/langwatch/compare/langwatch@v2.5.0...langwatch@v2.6.0) (2026-03-01)
 
 
